@@ -1,10 +1,10 @@
 :root{
   /* SpectraMinds design system tokens */
-  --ink:#1D1D1B; --ink-2:#262426; --ink-line:rgba(255,255,255,.16);
+  --ink:#0b2f3a; --ink-2:#134552; --ink-line:rgba(255,255,255,.16);
   --teal:#30B196; --blue:#009ADD; --green-text:#1A7A66; --blue-dark:#0070A8;
   --grad:linear-gradient(180deg,#30B196 0%,#009ADD 100%);
   --paper:#FFFFFF; --mist:#E5FFFB; --mint:#C4FFF5; --line:#cfe3df;
-  --text:#262426; --muted:#5A5A5A;
+  --text:#1b2b30; --muted:#4d666e;
   --display:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
   --body:'Figtree',system-ui,-apple-system,'Segoe UI',sans-serif;
   --r-sm:8px; --r-md:16px; --r-lg:24px;
@@ -45,7 +45,7 @@ a:hover{color:var(--ink)}
   .nav a:not(.btn){padding:.85rem 0;border-bottom:1px solid var(--ink-line)}
   .nav .btn{margin-top:1rem;text-align:center}
 }
-.hero{background:var(--ink);color:#fff;padding:clamp(2.5rem,5vw,4rem) 0 0;overflow:hidden}
+.hero{background:radial-gradient(120% 90% at 85% 0%,#17586a 0%,var(--ink) 55%);color:#fff;padding:clamp(2.5rem,5vw,4rem) 0 0;overflow:hidden}
 .hero h1{color:#fff;font-weight:800;font-size:clamp(2.6rem,5.6vw,4.6rem);line-height:1.02;letter-spacing:-.03em;max-width:19ch;text-wrap:balance}
 .hero .sub{font-size:clamp(1.12rem,1.5vw,1.3rem);color:rgba(255,255,255,.82);max-width:56ch;margin:1.3rem 0 1.6rem}
 .hero .actions{display:flex;flex-wrap:wrap;gap:.9rem}
@@ -161,7 +161,7 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .formnote{font-family:var(--display);font-size:.88rem;color:rgba(255,255,255,.65);margin:0}
 #status{font-family:var(--display);font-size:.98rem;margin:0;min-height:1.5em;color:#8fe6d2}
 @media (max-width:900px){.cwrap{grid-template-columns:1fr}.row2{grid-template-columns:1fr}}
-.foot{background:#141413;color:rgba(255,255,255,.7);padding:2rem 0;font-family:var(--display);font-size:.92rem}
+.foot{background:#071f27;color:rgba(255,255,255,.7);padding:2rem 0;font-family:var(--display);font-size:.92rem}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 2rem}
 .foot a{color:rgba(255,255,255,.8)}
 .foot a:hover{color:#fff}
