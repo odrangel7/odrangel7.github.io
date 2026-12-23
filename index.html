@@ -19,9 +19,9 @@
 <meta property="og:url" content="https://spectraminds.io/">
 <meta name="theme-color" content="#0b2f3a">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "SpectraMinds", "url": "https://spectraminds.io/", "email": "info@spectraminds.io", "inLanguage": "en", "description": "Metabolomics, lipidomics and proteomics data analysis that turns complex spectra into clear biological insight, for research that gets published.", "founder": {"@type": "Person", "name": "Oscar Daniel Rangel-Huerta"}, "sameAs": ["https://www.linkedin.com/company/spectraminds", "https://github.com/odrangel7", "https://orcid.org/0000-0001-8585-0108"]}</script>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -136,12 +136,15 @@
           <li><a href="https://github.com/odrangel7">GitHub</a></li>
         </ul>
       </div>
-      <ul class="facts">
+      <div>
+        <figure class="portrait"><img src="/assets/portrait.jpg" alt="Dr. Oscar Daniel Rangel-Huerta in the laboratory" width="759" height="760" loading="lazy"></figure>
+        <ul class="facts">
 <li><b>10+ years</b>in metabolomics and MS data analysis</li>
 <li><b>40+ publications</b>cited more than 1,600 times</li>
 <li><b>Spain, Norway and beyond</b>collaborations across Europe</li>
 <li><b>Fully remote</b>working with teams worldwide</li>
-      </ul>
+        </ul>
+      </div>
     </div>
     <div class="why">
 <div><h3>Reproducibility by default</h3><p>Every deliverable includes documented, version-controlled R code, not just a report.</p></div>
@@ -195,7 +198,7 @@
       <div><label for="f-msg">Message</label><textarea id="f-msg" name="msg" required></textarea></div>
       <div><button class="btn btn-solid" type="submit">Send message</button></div>
       <p id="status" role="status"></p>
-      <p class="formnote">Sending opens your email app with the message filled in. To share files, reply to the email with attachments.</p>
+      <p class="formnote">Sending opens your email app with the message filled in. To share files, reply to the email with attachments. <a href="/privacy/">Privacy policy</a>.</p>
     </form>
   </div>
 </section>
@@ -203,7 +206,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 SpectraMinds</span>
-    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Services</a> · <a href="#partners">Who we work with</a> · <a href="#about">About</a> · <a href="#faq">FAQ</a></span>
+    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Services</a> · <a href="#partners">Who we work with</a> · <a href="#about">About</a> · <a href="#faq">FAQ</a> · <a href="/privacy/">Privacy policy</a></span>
   </div>
 </footer>
 <script>window.SM_I18N={"spectrum": [{"short": "Choline", "name": "Choline", "meta": "C5H14NO+ · m/z 104.1070 · [M]+", "text": "A small quaternary amine that shows up early in the spectrum. Its exact mass and retention time against an authentic standard make this a confident identification, and it anchors the choline-containing lipid classes further along."}, {"short": "Leucine / isoleucine", "name": "Leucine or isoleucine", "meta": "C6H14NO2+ · m/z 132.1019 · [M+H]+", "text": "Same formula, same mass, two different molecules. Mass alone cannot separate them, so we use retention time and standards before reporting one over the other."}, {"short": "Phosphocholine fragment", "name": "Phosphocholine fragment", "meta": "C5H15NO4P+ · m/z 184.0733 · MS/MS product ion", "text": "Not a compound in the sample but a fingerprint: this fragment appears in the MS/MS of phosphatidylcholines and lysophosphatidylcholines, and tells us which lipid class the larger ions belong to."}, {"short": "Tryptophan", "name": "Tryptophan", "meta": "C11H13N2O2+ · m/z 205.0972 · [M+H]+", "text": "A clean, abundant amino acid peak. We confirm it by matching the MS/MS spectrum to a library and checking the isotope pattern, then carry it into the statistics."}, {"short": "LPC 16:0", "name": "Lysophosphatidylcholine 16:0", "meta": "C24H51NO7P+ · m/z 496.3398 · [M+H]+", "text": "The product ion at m/z 184.0733 puts this in the lysophosphatidylcholine class. The precursor mass and library match then give the acyl chain. This is the step where automated matches get a manual check."}, {"short": "PC 34:1", "name": "Phosphatidylcholine 34:1", "meta": "C42H83NO8P+ · m/z 760.5851 · [M+H]+", "text": "A major membrane lipid. The sum composition 34:1 comes from the exact mass. Resolving which two fatty acids make it up needs MS/MS, and we report only the level the evidence supports."}], "form": {"copied": "Address copied.", "copyFail": "Copy failed. The address is info@spectraminds.io.", "fill": "Add your name, email and a message first.", "opening": "Opening your email app. If nothing opens, write to info@spectraminds.io.", "subject": "Project inquiry from {n}", "lName": "Name", "lEmail": "Email", "lOrg": "Organization", "lStage": "Project stage"}};</script>

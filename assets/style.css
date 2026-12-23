@@ -171,3 +171,19 @@ input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px soli
 .nf h1{color:#fff;font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:1rem}
 .nf p{color:rgba(255,255,255,.82)}
 .nf a{color:#8fe6d2}
+
+/* Portrait in the About section */
+.portrait{margin:0 0 1.6rem}
+.portrait img{display:block;width:100%;height:auto;border-radius:.9rem}
+
+/* Privacy policy pages */
+.top .bar{display:flex;align-items:center;gap:1.2rem}
+.top .bar a.back{font-family:var(--display);font-weight:500;font-size:.95rem;color:rgba(255,255,255,.86);text-decoration:none}
+.top .bar a.back:hover{color:#fff;text-decoration:underline}
+.doc{padding:clamp(3rem,7vw,5rem) 0 clamp(4rem,8vw,6rem)}
+.doc .narrow{width:min(760px,100% - 3rem);margin-inline:auto}
+.doc h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.doc .upd{font-family:var(--display);color:var(--muted);margin:.8rem 0 2.4rem;font-size:.98rem}
+.doc h2{font-size:1.4rem;letter-spacing:-.015em;margin:2.2rem 0 .6rem}
+.doc p{max-width:none}
+.formnote a{color:#8fe6d2}

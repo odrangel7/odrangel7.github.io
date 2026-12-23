@@ -19,9 +19,9 @@
 <meta property="og:url" content="https://spectraminds.io/no/">
 <meta name="theme-color" content="#0b2f3a">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "SpectraMinds", "url": "https://spectraminds.io/no/", "email": "info@spectraminds.io", "inLanguage": "nb", "description": "Dataanalyse for metabolomikk, lipidomikk og proteomikk som gjør komplekse spektre om til tydelig biologisk innsikt, for forskning som blir publisert.", "founder": {"@type": "Person", "name": "Oscar Daniel Rangel-Huerta"}, "sameAs": ["https://www.linkedin.com/company/spectraminds", "https://github.com/odrangel7", "https://orcid.org/0000-0001-8585-0108"]}</script>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -136,12 +136,15 @@
           <li><a href="https://github.com/odrangel7">GitHub</a></li>
         </ul>
       </div>
-      <ul class="facts">
+      <div>
+        <figure class="portrait"><img src="/assets/portrait.jpg" alt="Dr. Oscar Daniel Rangel-Huerta i laboratoriet" width="759" height="760" loading="lazy"></figure>
+        <ul class="facts">
 <li><b>Over 10 år</b>innen metabolomikk og MS-dataanalyse</li>
 <li><b>Over 40 publikasjoner</b>sitert mer enn 1 600 ganger</li>
 <li><b>Spania, Norge og videre</b>samarbeid i hele Europa</li>
 <li><b>Helt eksternt</b>jobber med team over hele verden</li>
-      </ul>
+        </ul>
+      </div>
     </div>
     <div class="why">
 <div><h3>Reproduserbarhet som standard</h3><p>Hver leveranse inneholder dokumentert, versjonskontrollert R-kode, ikke bare en rapport.</p></div>
@@ -195,7 +198,7 @@
       <div><label for="f-msg">Melding</label><textarea id="f-msg" name="msg" required></textarea></div>
       <div><button class="btn btn-solid" type="submit">Send melding</button></div>
       <p id="status" role="status"></p>
-      <p class="formnote">Når du sender, åpnes e-postprogrammet ditt med meldingen ferdig utfylt. Vil du dele filer, svarer du på e-posten med vedlegg.</p>
+      <p class="formnote">Når du sender, åpnes e-postprogrammet ditt med meldingen ferdig utfylt. Vil du dele filer, svarer du på e-posten med vedlegg. <a href="/no/personvern/">Personvernerklæring</a>.</p>
     </form>
   </div>
 </section>
@@ -203,7 +206,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 SpectraMinds</span>
-    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Tjenester</a> · <a href="#partners">Hvem vi jobber med</a> · <a href="#about">Om oss</a> · <a href="#faq">Spørsmål</a></span>
+    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Tjenester</a> · <a href="#partners">Hvem vi jobber med</a> · <a href="#about">Om oss</a> · <a href="#faq">Spørsmål</a> · <a href="/no/personvern/">Personvernerklæring</a></span>
   </div>
 </footer>
 <script>window.SM_I18N={"spectrum": [{"short": "Kolin", "name": "Kolin", "meta": "C5H14NO+ · m/z 104.1070 · [M]+", "text": "Et lite kvartært amin som dukker opp tidlig i spektret. Eksakt masse og retensjonstid mot en autentisk standard gir en sikker identifikasjon, og kolin er utgangspunktet for lipidklassene med kolin lenger bort i spektret."}, {"short": "Leucin / isoleucin", "name": "Leucin eller isoleucin", "meta": "C6H14NO2+ · m/z 132.1019 · [M+H]+", "text": "Samme formel, samme masse, to ulike molekyler. Massen alene skiller dem ikke, så vi bruker retensjonstid og standarder før vi oppgir det ene fremfor det andre."}, {"short": "Fosfokolinfragment", "name": "Fosfokolinfragment", "meta": "C5H15NO4P+ · m/z 184.0733 · MS/MS-fragmention", "text": "Ikke en forbindelse i prøven, men et fingeravtrykk: dette fragmentet finnes i MS/MS av fosfatidylkoliner og lysofosfatidylkoliner, og viser hvilken lipidklasse de større ionene tilhører."}, {"short": "Tryptofan", "name": "Tryptofan", "meta": "C11H13N2O2+ · m/z 205.0972 · [M+H]+", "text": "En ren og kraftig aminosyretopp. Vi bekrefter den ved å sammenligne MS/MS-spektret med et bibliotek og kontrollere isotopmønsteret, og tar den deretter med i statistikken."}, {"short": "LPC 16:0", "name": "Lysofosfatidylkolin 16:0", "meta": "C24H51NO7P+ · m/z 496.3398 · [M+H]+", "text": "Fragmentionet ved m/z 184.0733 plasserer den i klassen lysofosfatidylkoliner. Masse og biblioteksmatch for forløperionet gir deretter acylkjeden. Dette er trinnet der automatiske treff får en manuell kontroll."}, {"short": "PC 34:1", "name": "Fosfatidylkolin 34:1", "meta": "C42H83NO8P+ · m/z 760.5851 · [M+H]+", "text": "Et vanlig membranlipid. Sammensetningen 34:1 følger av eksakt masse. For å finne ut hvilke to fettsyrer det består av trengs MS/MS, og vi oppgir bare det nivået dataene støtter."}], "form": {"copied": "Adressen er kopiert.", "copyFail": "Kopieringen mislyktes. Adressen er info@spectraminds.io.", "fill": "Fyll inn navn, e-post og en melding først.", "opening": "Åpner e-postprogrammet ditt. Hvis ingenting åpnes, skriv til info@spectraminds.io.", "subject": "Prosjekthenvendelse fra {n}", "lName": "Navn", "lEmail": "E-post", "lOrg": "Organisasjon", "lStage": "Prosjektfase"}};</script>

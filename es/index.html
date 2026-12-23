@@ -19,9 +19,9 @@
 <meta property="og:url" content="https://spectraminds.io/es/">
 <meta name="theme-color" content="#0b2f3a">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="preload" href="/assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "SpectraMinds", "url": "https://spectraminds.io/es/", "email": "info@spectraminds.io", "inLanguage": "es", "description": "Análisis de datos de metabolómica, lipidómica y proteómica que convierte espectros complejos en conclusiones biológicas claras, para investigación que se publica.", "founder": {"@type": "Person", "name": "Oscar Daniel Rangel-Huerta"}, "sameAs": ["https://www.linkedin.com/company/spectraminds", "https://github.com/odrangel7", "https://orcid.org/0000-0001-8585-0108"]}</script>
 <link rel="stylesheet" href="/assets/style.css">
 </head>
@@ -136,12 +136,15 @@
           <li><a href="https://github.com/odrangel7">GitHub</a></li>
         </ul>
       </div>
-      <ul class="facts">
+      <div>
+        <figure class="portrait"><img src="/assets/portrait.jpg" alt="El Dr. Oscar Daniel Rangel-Huerta en el laboratorio" width="759" height="760" loading="lazy"></figure>
+        <ul class="facts">
 <li><b>Más de 10 años</b>en metabolómica y análisis de datos de EM</li>
 <li><b>Más de 40 publicaciones</b>citadas más de 1.600 veces</li>
 <li><b>España, Noruega y más allá</b>colaboraciones en toda Europa</li>
 <li><b>Totalmente remoto</b>trabajando con equipos de todo el mundo</li>
-      </ul>
+        </ul>
+      </div>
     </div>
     <div class="why">
 <div><h3>Reproducibilidad por defecto</h3><p>Cada entrega incluye código R documentado y con control de versiones, no solo un informe.</p></div>
@@ -195,7 +198,7 @@
       <div><label for="f-msg">Mensaje</label><textarea id="f-msg" name="msg" required></textarea></div>
       <div><button class="btn btn-solid" type="submit">Enviar mensaje</button></div>
       <p id="status" role="status"></p>
-      <p class="formnote">Al enviar se abre tu aplicación de correo con el mensaje ya escrito. Para compartir archivos, responde al correo con los adjuntos.</p>
+      <p class="formnote">Al enviar se abre tu aplicación de correo con el mensaje ya escrito. Para compartir archivos, responde al correo con los adjuntos. <a href="/es/privacidad/">Política de privacidad</a>.</p>
     </form>
   </div>
 </section>
@@ -203,7 +206,7 @@
 <footer class="foot">
   <div class="wrap">
     <span>© 2026 SpectraMinds</span>
-    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Servicios</a> · <a href="#partners">Con quién trabajamos</a> · <a href="#about">Quiénes somos</a> · <a href="#faq">Preguntas</a></span>
+    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Servicios</a> · <a href="#partners">Con quién trabajamos</a> · <a href="#about">Quiénes somos</a> · <a href="#faq">Preguntas</a> · <a href="/es/privacidad/">Política de privacidad</a></span>
   </div>
 </footer>
 <script>window.SM_I18N={"spectrum": [{"short": "Colina", "name": "Colina", "meta": "C5H14NO+ · m/z 104.1070 · [M]+", "text": "Una amina cuaternaria pequeña que aparece al inicio del espectro. Su masa exacta y su tiempo de retención frente a un estándar auténtico permiten una identificación fiable, y sirve de ancla para las clases de lípidos con colina que aparecen más adelante."}, {"short": "Leucina / isoleucina", "name": "Leucina o isoleucina", "meta": "C6H14NO2+ · m/z 132.1019 · [M+H]+", "text": "Misma fórmula, misma masa, dos moléculas distintas. La masa sola no las separa, así que usamos el tiempo de retención y estándares antes de informar de una u otra."}, {"short": "Fragmento de fosfocolina", "name": "Fragmento de fosfocolina", "meta": "C5H15NO4P+ · m/z 184.0733 · ion producto MS/MS", "text": "No es un compuesto de la muestra sino una huella: este fragmento aparece en el MS/MS de fosfatidilcolinas y lisofosfatidilcolinas, y nos dice a qué clase de lípido pertenecen los iones más grandes."}, {"short": "Triptófano", "name": "Triptófano", "meta": "C11H13N2O2+ · m/z 205.0972 · [M+H]+", "text": "Un pico de aminoácido limpio y abundante. Lo confirmamos comparando el espectro MS/MS con una biblioteca y revisando el patrón isotópico, y después lo llevamos a la estadística."}, {"short": "LPC 16:0", "name": "Lisofosfatidilcolina 16:0", "meta": "C24H51NO7P+ · m/z 496.3398 · [M+H]+", "text": "El ion producto de m/z 184.0733 la sitúa en la clase de las lisofosfatidilcolinas. La masa del precursor y la coincidencia con la biblioteca indican después la cadena acilo. Es el paso en el que las coincidencias automáticas pasan una revisión manual."}, {"short": "PC 34:1", "name": "Fosfatidilcolina 34:1", "meta": "C42H83NO8P+ · m/z 760.5851 · [M+H]+", "text": "Un lípido de membrana mayoritario. La composición total 34:1 sale de la masa exacta. Saber qué dos ácidos grasos la forman requiere MS/MS, y solo informamos del nivel que la evidencia respalda."}], "form": {"copied": "Dirección copiada.", "copyFail": "No se pudo copiar. La dirección es info@spectraminds.io.", "fill": "Primero escribe tu nombre, tu correo y un mensaje.", "opening": "Abriendo tu aplicación de correo. Si no se abre, escribe a info@spectraminds.io.", "subject": "Consulta de proyecto de {n}", "lName": "Nombre", "lEmail": "Correo", "lOrg": "Organización", "lStage": "Etapa del proyecto"}};</script>
