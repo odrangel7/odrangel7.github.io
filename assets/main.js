@@ -20,6 +20,11 @@
 
   var svg = document.getElementById('spectrum');
   if (svg) {
+    var defs = el('defs', {});
+    var lg = el('linearGradient', { id: 'smg', x1: 0, y1: 0, x2: 0, y2: 1 });
+    lg.appendChild(el('stop', { offset: '0', 'stop-color': '#30B196' }));
+    lg.appendChild(el('stop', { offset: '1', 'stop-color': '#009ADD' }));
+    defs.appendChild(lg); svg.appendChild(defs);
     svg.appendChild(el('line', { 'class': 'axis', x1: L - 10, x2: L + W + 10, y1: BASE, y2: BASE }));
     for (var t = 100; t <= 700; t += 100) {
       var g = el('g', { 'class': 'tick' });
@@ -29,7 +34,7 @@
       g.appendChild(tx);
       svg.appendChild(g);
     }
-    var mzt = el('text', { x: xs(800), y: BASE + 22, 'text-anchor': 'middle', fill: 'rgba(255,255,255,.6)', 'font-family': 'Bricolage Grotesque, sans-serif', 'font-size': 12 });
+    var mzt = el('text', { x: xs(800), y: BASE + 22, 'text-anchor': 'middle', fill: 'rgba(255,255,255,.6)', 'font-family': 'Figtree, system-ui, sans-serif', 'font-size': 12 });
     mzt.textContent = 'm/z';
     svg.appendChild(mzt);
 
