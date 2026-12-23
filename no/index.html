@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpectraMinds | Dataanalyse for metabolomikk og massespektrometri</title>
+<meta name="claude:search" content="Nettsted for SpectraMinds, et konsulentfirma for dataanalyse innen metabolomikk, lipidomikk og proteomikk, på norsk. Mørk åpningsseksjon med et interaktivt massespektrum, deretter tjenester, samarbeidsformer, partnere, om oss, vanlige spørsmål og kontaktskjema. Blågrønt og blått på mørk blekkfarge, én side.">
+<meta name="description" content="Dataanalyse for metabolomikk, lipidomikk og proteomikk med LC-MS/MS: prosessering, statistikk, annotering av metabolitter og reproduserbare R-pipelines, fra rå spektre til publisering. Første konsultasjon er gratis.">
+<link rel="canonical" href="https://spectraminds.io/no/">
+<link rel="alternate" hreflang="en" href="https://spectraminds.io/">
+<link rel="alternate" hreflang="es" href="https://spectraminds.io/es/">
+<link rel="alternate" hreflang="no" href="https://spectraminds.io/no/">
+<link rel="alternate" hreflang="x-default" href="https://spectraminds.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SpectraMinds">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:title" content="SpectraMinds: fra massespektre til løsninger">
+<meta property="og:description" content="Dataanalyse for metabolomikk, lipidomikk og proteomikk som gjør komplekse spektre om til tydelig biologisk innsikt, for forskning som blir publisert.">
+<meta property="og:url" content="https://spectraminds.io/no/">
+<meta name="theme-color" content="#0b2f3a">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "SpectraMinds", "url": "https://spectraminds.io/no/", "email": "info@spectraminds.io", "inLanguage": "nb", "description": "Dataanalyse for metabolomikk, lipidomikk og proteomikk som gjør komplekse spektre om til tydelig biologisk innsikt, for forskning som blir publisert.", "founder": {"@type": "Person", "name": "Oscar Daniel Rangel-Huerta"}, "sameAs": ["https://www.linkedin.com/company/spectraminds", "https://github.com/odrangel7", "https://orcid.org/0000-0001-8585-0108"]}</script>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Hopp til innhold</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="SpectraMinds, tilbake til toppen"><img src="/assets/logo-horizontal-dark.png" alt="SpectraMinds" width="140" height="42"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Meny</button>
+    <nav class="nav" id="nav" aria-label="Hovedmeny">
+      <a href="#services">Tjenester</a>
+      <a href="#partners">Hvem vi jobber med</a>
+      <a href="#about">Om oss</a>
+      <a href="#faq">Spørsmål</a>
+      <a class="btn btn-solid" href="#contact">Bestill en gratis konsultasjon</a>
+      <div class="langs" role="group" aria-label="Språk"><a href="/" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es">ES</a><a href="/no/" lang="nb" hreflang="no" aria-current="true">NO</a></div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <h1>Fra massespektre til løsninger</h1>
+    <p class="sub">Dataanalyse for metabolomikk, lipidomikk, proteomikk og massespektrometri som gjør komplekse spektre om til tydelig, anvendbar biologisk innsikt, for forskning som blir publisert.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#contact">Bestill en gratis konsultasjon</a>
+      <a class="btn btn-line" href="#services">Se tjenestene våre</a>
+    </div>
+    <div class="scope">
+      <div class="scope-head"><span>Velg en topp for å se hvordan vi tolker den</span><span>Illustrerende LC-MS-spektrum, positiv modus</span></div>
+      <svg id="spectrum" viewBox="0 0 1000 300" role="img" aria-label="Massespektrum med seks annoterte topper. Bruk knappene under for å velge en."></svg>
+      <ul class="chips" id="chips" aria-label="Annoterte topper"></ul>
+      <div class="read" aria-live="polite">
+        <div><h2 id="r-name"></h2><p class="meta" id="r-meta"></p></div>
+        <div><p id="r-text"></p><p class="fine">Massene er teoretiske eksakte verdier. Toppene rundt er simulert.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap svc">
+    <div class="intro">
+      <h2>Fra rå spektre til holdbare resultater</h2>
+      <p class="lead">Helhetlig analyse av metabolomikk-, lipidomikk- og proteomikkdata fra LC-MS/MS, fra instrumentdata til figurer klare for publisering. Alle prosjekter leveres med reproduserbar kode og tydelig dokumentasjon.</p>
+      <a class="btn btn-dark" href="#contact">Usikker på hvor du skal begynne? Ta kontakt</a>
+    </div>
+    <ul class="svc-list">
+<li><h3>Prosessering av metabolomikkdata</h3><p>Rådataene dine, prosessert og kvalitetskontrollert med verktøyene plattformen din forventer: deteksjon av features, alignment, gap-filling og kvalitetskontroll.</p><details><summary>Dette er inkludert</summary><ul><li>LC-MS/MS-prosessering med mzMine, Compound Discoverer, MS-DIAL og Skyline</li><li>Data fra Orbitrap, Q-TOF og trippel-kvadrupol</li><li>Batchkorreksjon, normalisering og QC-basert filtrering</li><li>Rå- og leverandørformater: .raw (Thermo), .d (Agilent), .wiff (Sciex), mzML, mzXML, CDF</li></ul></details></li>
+<li><h3>Statistisk analyse og kjemometri</h3><p>Statistikk som svarer på det biologiske spørsmålet ditt, ikke bare et PCA-plott. Klassiske og multivariate metoder med grundig validering, slik at konklusjonene holder i fagfellevurdering.</p><details><summary>Dette er inkludert</summary><ul><li>Multivariat analyse: PCA, PLS-DA, OPLS-DA</li><li>Univariat testing: t-tester, ANOVA, Kruskal-Wallis</li><li>Pathway-anrikning med KEGG, Reactome og MetaboAnalyst</li><li>Analyse av differensielle metabolitter, biomarkørfunn og validering</li><li>Multivariat modellering i R: mixOmics (DIABLO), notame, MetaboAnalystR</li></ul></details></li>
+<li><h3>Annotering og identifisering av metabolitter</h3><p>Fra ukjente features til sikre identifikasjoner. Spektraltolkning, in silico-verktøy og databasesøk, alltid med manuell kontroll, fordi et automatisk treff alene ikke er en identifikasjon.</p><details><summary>Dette er inkludert</summary><ul><li>Tolkning av MS/MS-spektre</li><li>In silico-fragmentering med CFM-ID og MetFrag</li><li>Databasesøk i HMDB, LIPID MAPS, MoNA og GNPS</li><li>Annoteringsarbeidsflyter i Compound Discoverer</li><li>Manuell verifisering av hver rapporterte forbindelse</li></ul></details></li>
+<li><h3>Rådgivning om studiedesign</h3><p>Det billigste problemet å løse er det som aldri oppstår. Ta oss med før datainnsamlingen, så hjelper vi deg å utforme en studie dataene dine kan bære.</p><details><summary>Dette er inkludert</summary><ul><li>Beregning av utvalgsstørrelse</li><li>QC-strategi: samlet QC, blanker, injeksjonsrekkefølge</li><li>Reduksjon av batcheffekter</li><li>Optimalisering av forsøksdesign</li><li>Støtte til metodeutvikling og planlegging før datainnsamling</li></ul></details></li>
+<li><h3>Reproduserbare analyse-pipelines</h3><p>Hver analyse er en pipeline, ikke et enkeltstående skript: versjonskontrollert, dokumentert og mulig å kjøre på nytt, slik at resultatene kan reproduseres, bygges videre på eller etterprøves måneder senere.</p><details><summary>Dette er inkludert</summary><ul><li>Skreddersydde R-skript og arbeidsflyter (xcms, notame, mixOmics, MetaboAnalystR)</li><li>Versjonskontrollert kode på GitHub</li><li>FAIR-prinsippene for data</li><li>Reproduserbare rapporter med full dokumentasjon</li><li>Standardrutiner for teamet ditt</li></ul></details></li>
+<li><h3>Støtte til publisering</h3><p>Vi hjelper analysen gjennom fagfellevurderingen: figurer, metodedeler, statistisk rapportering og svar til fagfeller som er nøyaktige, komplette og holdbare.</p><details><summary>Dette er inkludert</summary><ul><li>Figurer i publiseringskvalitet</li><li>Metodedeler til manuskripter</li><li>Supplerende tabeller og data</li><li>Statistisk rapportering som møter tidsskriftenes krav</li><li>Hjelp med svar til fagfeller</li></ul></details></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec alt" id="how">
+  <div class="wrap">
+    <h2>Velg hvordan vi jobber sammen</h2>
+    <p class="lead" style="margin-top:1rem">Hvert samarbeid har avgrenset omfang og leveranser som avtales før arbeidet starter. Prisen avhenger av prosjektets størrelse: etter en gratis konsultasjon får du et fast tilbud.</p>
+    <div class="eng">
+<article><h3>Standard analysepakke</h3><p class="for">Ett datasett, fullt analysert, fra rådata til resultater du kan stå inne for.</p><ul><li>QC-kontroll og prosessering av ett LC-MS/MS-datasett</li><li>Univariat og multivariat statistikk</li><li>Pathway-anrikning</li><li>Rapport med tolkning og figurer i publiseringskvalitet</li><li>Dokumentert R-kode og 30 dagers støtteperiode</li></ul><p class="when">Vanlig leveringstid: 3 til 4 uker</p></article>
+<article><h3>Full studiestøtte</h3><p class="for">En analysepartner gjennom hele prosjektet, fra studiedesign til publisering.</p><ul><li>Alt i standardpakken</li><li>Studiedesign og QC-strategi før datainnsamling</li><li>Statusmøter ved avtalte milepæler</li><li>Annotering med manuell kontroll</li><li>Metodedeler, supplerende materiale og svar til fagfeller</li><li>Medforfatterskap når bidraget tilsier det (ICMJE)</li></ul><p class="when">Vanlig tidsløp: 4 til 8 uker med analyse pluss løpende støtte</p></article>
+<article><h3>Rådgivningsavtale</h3><p class="for">En analysepartner på kall for team uten egen statistiker.</p><ul><li>Månedlig pakke med konsulenttimer</li><li>Gjennomgang av protokoller, resultater og figurer underveis</li><li>Prioritert i kalenderen</li><li>Fleksibelt: kan settes på pause når laboratoriearbeidet tar over</li></ul><p class="when">Løpende månedlig avtale</p></article>
+    </div>
+    <p class="extras">Tilgjengelig i tillegg, og kan kombineres med alle pakker: QC-revisjoner og reanalyse av eksisterende datasett, FAIR-datahåndtering og levering til databaser, og kurs for forskningsgrupper.</p>
+    <h2 style="margin-top:4.5rem;font-size:clamp(1.6rem,2.8vw,2.1rem)">Fra første melding til sluttrapport</h2>
+    <ol class="flow">
+<li><h3>Gratis konsultasjon</h3><p>Vi går gjennom forskningsspørsmålene og dataene dine, og anbefaler en analysestrategi.</p></li>
+<li><h3>Forslag og tilbud</h3><p>Fast omfang, tidsplan og pris før arbeidet starter.</p></li>
+<li><h3>Analyse</h3><p>Reproduserbare pipelines, med statusmøter ved avtalte milepæler.</p></li>
+<li><h3>Levering og støtte</h3><p>Rapport, figurer, annoterte tabeller og dokumentert kode, pluss 30 dagers støtte.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="partners">
+  <div class="wrap">
+    <h2>Partnere i reelle forskningsprosjekter</h2>
+    <p class="lead" style="margin-top:1rem">SpectraMinds bidrar med dataanalyse innen metabolomikk og massespektrometri i prosjekter om menneskers helse, landbruk og materialsikkerhet, sammen med universiteter, offentlige forskningsinstitutter og anvendte forskningsmiljøer i hele Europa.</p>
+    <div style="margin-top:2.4rem">
+<div class="part"><div class="sector">Menneskers helse, kliniske biomarkører</div><div><h3>Universitetet i Granada: DIVERSE</h3><p>Metabolomikkanalyse for DIVERSE («Disentangling the Interplay Between Behaviors and Biomarkers Across the Lifespan»), en studie av hvordan biomarkører for kosthold, fysisk aktivitet, stillesitting og søvn henger sammen gjennom livsfasene.</p></div></div>
+<div class="part"><div class="sector">Landbruk, dyre- og plantehelse</div><div><h3>Veterinærinstituttet: Cropdrive</h3><p>Støtte til metabolomikk i Cropdrive, et prosjekt finansiert av Norges forskningsråd om hvordan dekkvekster påvirker jordhelse, jordbårne patogener og avling i potet og rotvekster.</p></div></div>
+<div class="part"><div class="sector">Anvendt forskning, materialsikkerhet</div><div><h3>NIOM</h3><p>Pågående samarbeid med NIOM, Nordisk institutt for odontologiske materialer, i Oslo.</p></div></div>
+    </div>
+    <h2 style="margin-top:4.5rem;font-size:clamp(1.6rem,2.8vw,2.1rem)">Hvem vi hjelper</h2>
+    <div class="who">
+<div><h3>Akademiske og kliniske forskere</h3><p>Du har prøver, et LC-MS-instrument eller en kjernefasilitet, og en frist for publisering. Vi tar dataene dine fra rådata til validert statistikk, figurer og en metodedel du kan forsvare i fagfellevurderingen.</p><span class="need">Prosessering, statistikk, annotering, støtte til publisering</span></div>
+<div><h3>Offentlige og uavhengige forskningsinstitutter</h3><p>Prosjektene dine varer i årevis, går over flere arbeidspakker og har rapporteringskrav. Vi blir med som langsiktig analysepartner, med reproduserbare pipelines og dokumentasjon.</p><span class="need">Pipelines, studiedesign, forskningssamarbeid</span></div>
+<div><h3>Mat-, landbruks- og miljøprosjekter</h3><p>Metabolomikk på jord, planter og mat med praktisk betydning: plantehelse, matkvalitet, miljøpåvirkning. Vi henter ut biologisk signal fra komplekse feltforsøk.</p><span class="need">Studiedesign, prosessering, kjemometri</span></div>
+<div><h3>Team som er nye innen metabolomikk</h3><p>Hvis du ennå ikke vet hvilken analyse du trenger, start med en gratis konsultasjon. Vi går gjennom forskningsspørsmålene og dataene dine sammen.</p><span class="need">Rådgivning, opplæring</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="about">
+  <div class="wrap">
+    <h2>Grundig analyse, tydelige svar</h2>
+    <div class="about" style="margin-top:2.2rem">
+      <div>
+        <p class="lead" style="margin-top:0">SpectraMinds finnes for å gjøre komplekse data fra metabolomikk, lipidomikk, proteomikk og massespektrometri om til tydelig, anvendbar biologisk innsikt som gir raskere oppdagelser og bedre beslutninger.</p>
+        <p>God analyse hviler på grundig studiedesign, åpne bioinformatikk-arbeidsflyter og tett samarbeid med kundene. Målet vårt er at dataanalyse skal være tilgjengelig, reproduserbar og en del av alle faser i prosjektet ditt, fra planlegging til publisering.</p>
+        <h3>Dr. Oscar Daniel Rangel-Huerta, grunnlegger</h3>
+        <p>Jeg er biokjemiker og spesialiserer meg på dataanalyse innen metabolomikk og massespektrometri, med mer enn ti års erfaring fra ernæringsmetabolomikk, sykdomsbiomarkører, toksinologi og miljøforskning.</p>
+        <p>Jeg tok doktorgraden i biokjemi og molekylærbiologi ved Universitetet i Granada, og var deretter postdoktor ved Universitetet i Oslo og Veterinærinstituttet. Arbeidet mitt ligger der kjemi møter datavitenskap: LC-MS/MS-prosessering, multivariat statistikk og reproduserbare analyse-pipelines i R. Jeg jobber som konsulent, som samarbeidspartner og som medforfatter når bidraget tilsier det.</p>
+        <ul class="links">
+          <li><a href="https://orcid.org/0000-0001-8585-0108">ORCID</a></li>
+          <li><a href="https://www.linkedin.com/company/spectraminds">LinkedIn</a></li>
+          <li><a href="https://github.com/odrangel7">GitHub</a></li>
+        </ul>
+      </div>
+      <ul class="facts">
+<li><b>Over 10 år</b>innen metabolomikk og MS-dataanalyse</li>
+<li><b>Over 40 publikasjoner</b>sitert mer enn 1 600 ganger</li>
+<li><b>Spania, Norge og videre</b>samarbeid i hele Europa</li>
+<li><b>Helt eksternt</b>jobber med team over hele verden</li>
+      </ul>
+    </div>
+    <div class="why">
+<div><h3>Reproduserbarhet som standard</h3><p>Hver leveranse inneholder dokumentert, versjonskontrollert R-kode, ikke bare en rapport.</p></div>
+<div><h3>Helhet i prosjektet</h3><p>QC-strategi, batcheffekter og statistisk styrke vurderes før den første prøven samles inn.</p></div>
+<div><h3>Laget for fagfellevurdering</h3><p>Validert statistikk, figurer på tidsskriftnivå og holdbare metodedeler.</p></div>
+<div><h3>Konfidensielt som standard</h3><p>Taushetsavtaler og GDPR-avtaler er vanlig praksis.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div>
+      <h2>Vanlige spørsmål</h2>
+      <p class="lead" style="margin-top:1rem">Slik er det å jobbe med SpectraMinds, fra første melding til sluttrapport. Noe annet? <a href="#contact">Spør oss direkte</a>.</p>
+    </div>
+    <div class="faq-list">
+<details><summary>Hva slags data jobber dere med?</summary><p>LC-MS/MS-data for metabolomikk, lipidomikk og proteomikk fra alle de vanlige instrumentene (Orbitrap, Q-TOF, trippel-kvadrupol), i rå- og leverandørformater (.raw, .d, .wiff) og åpne formater som mzML. Er du usikker på om datasettet ditt passer, beskriver du det i den gratis konsultasjonen, så sier vi fra.</p></details>
+<details><summary>Hva koster en analyse?</summary><p>Prisen avhenger av prosjektets størrelse og omfang, så vi har ingen fast prisliste. Etter en gratis konsultasjon får du et fast tilbud med avtalt omfang, leveranser og tidsplan før arbeidet starter.</p></details>
+<details><summary>Hvor lang tid tar et prosjekt?</summary><p>En standard analyse av ett datasett tar vanligvis 3 til 4 uker. Full studiestøtte er 4 til 8 uker med analyse pluss løpende støtte. Forslaget ditt inneholder en konkret tidsplan med statusmøter ved avtalte milepæler.</p></details>
+<details><summary>Kan dere hjelpe før vi samler inn data?</summary><p>Ja, og det er ofte der vi gjør mest nytte. Rådgivning om studiedesign dekker utvalgsstørrelse, QC-strategi (samlet QC, blanker, injeksjonsrekkefølge) og reduksjon av batcheffekter, slik at dataene du samler inn kan bære konklusjonene du vil trekke.</p></details>
+<details><summary>Hva får jeg til slutt?</summary><p>En analyserapport med tolkning, figurer i publiseringskvalitet, annoterte tabeller og dokumentert, versjonskontrollert R-kode. Standardpakkene inkluderer 30 dagers støtte etter levering.</p></details>
+<details><summary>Er dataene mine konfidensielle?</summary><p>Ja. Dataene dine behandles som konfidensielle som standard, og taushetsavtaler og GDPR-avtaler er vanlig praksis. Alle henvendelser behandles likt, uansett om prosjektet blir noe av.</p></details>
+<details><summary>Blir dere med som medforfattere?</summary><p>Når bidraget tilsier det, etter ICMJE-kriteriene. Uansett støtter vi publiseringsprosessen: metodedeler, supplerende materiale, statistisk rapportering og svar til fagfeller.</p></details>
+<details><summary>Hvordan kommer vi i gang?</summary><p>Med en gratis konsultasjon. Fortell oss om prosjektet ditt i skjemaet under eller på info@spectraminds.io. Vi går gjennom forskningsspørsmålene og dataene dine og anbefaler en analysestrategi, uten forpliktelser.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap cwrap">
+    <div>
+      <h2>Har du data som trenger svar?</h2>
+      <p class="lead" style="margin-top:1rem">Fortell oss om prosjektet ditt. Vi går gjennom forskningsspørsmålene dine og anbefaler en analysestrategi, uten kostnad. Alle henvendelser er konfidensielle, og taushetsavtaler er velkomne.</p>
+      <div class="direct">
+        <p>Foretrekker du e-post?</p>
+        <p class="mail"><a href="mailto:info@spectraminds.io">info@spectraminds.io</a><button class="copy" type="button" id="copy">Kopier adressen</button></p>
+        <p style="margin-top:1.2rem"><a href="https://www.linkedin.com/company/spectraminds">LinkedIn</a> · <a href="https://github.com/odrangel7">GitHub</a> · <a href="https://orcid.org/0000-0001-8585-0108">ORCID</a></p>
+      </div>
+    </div>
+    <form id="cform" novalidate>
+      <div class="row2">
+        <div><label for="f-name">Navn</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-email">E-post</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="f-org">Organisasjon <span class="opt">(valgfritt)</span></label><input id="f-org" name="org" autocomplete="organization"></div>
+        <div><label for="f-stage">Prosjektfase <span class="opt">(valgfritt)</span></label>
+          <select id="f-stage" name="stage"><option value="">Velg en</option><option>Data er allerede samlet inn</option><option>Studien er under design</option><option>Utforsker bare</option></select></div>
+      </div>
+      <div><label for="f-msg">Melding</label><textarea id="f-msg" name="msg" required></textarea></div>
+      <div><button class="btn btn-solid" type="submit">Send melding</button></div>
+      <p id="status" role="status"></p>
+      <p class="formnote">Når du sender, åpnes e-postprogrammet ditt med meldingen ferdig utfylt. Vil du dele filer, svarer du på e-posten med vedlegg.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 SpectraMinds</span>
+    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Tjenester</a> · <a href="#partners">Hvem vi jobber med</a> · <a href="#about">Om oss</a> · <a href="#faq">Spørsmål</a></span>
+  </div>
+</footer>
+<script>window.SM_I18N={"spectrum": [{"short": "Kolin", "name": "Kolin", "meta": "C5H14NO+ · m/z 104.1070 · [M]+", "text": "Et lite kvartært amin som dukker opp tidlig i spektret. Eksakt masse og retensjonstid mot en autentisk standard gir en sikker identifikasjon, og kolin er utgangspunktet for lipidklassene med kolin lenger bort i spektret."}, {"short": "Leucin / isoleucin", "name": "Leucin eller isoleucin", "meta": "C6H14NO2+ · m/z 132.1019 · [M+H]+", "text": "Samme formel, samme masse, to ulike molekyler. Massen alene skiller dem ikke, så vi bruker retensjonstid og standarder før vi oppgir det ene fremfor det andre."}, {"short": "Fosfokolinfragment", "name": "Fosfokolinfragment", "meta": "C5H15NO4P+ · m/z 184.0733 · MS/MS-fragmention", "text": "Ikke en forbindelse i prøven, men et fingeravtrykk: dette fragmentet finnes i MS/MS av fosfatidylkoliner og lysofosfatidylkoliner, og viser hvilken lipidklasse de større ionene tilhører."}, {"short": "Tryptofan", "name": "Tryptofan", "meta": "C11H13N2O2+ · m/z 205.0972 · [M+H]+", "text": "En ren og kraftig aminosyretopp. Vi bekrefter den ved å sammenligne MS/MS-spektret med et bibliotek og kontrollere isotopmønsteret, og tar den deretter med i statistikken."}, {"short": "LPC 16:0", "name": "Lysofosfatidylkolin 16:0", "meta": "C24H51NO7P+ · m/z 496.3398 · [M+H]+", "text": "Fragmentionet ved m/z 184.0733 plasserer den i klassen lysofosfatidylkoliner. Masse og biblioteksmatch for forløperionet gir deretter acylkjeden. Dette er trinnet der automatiske treff får en manuell kontroll."}, {"short": "PC 34:1", "name": "Fosfatidylkolin 34:1", "meta": "C42H83NO8P+ · m/z 760.5851 · [M+H]+", "text": "Et vanlig membranlipid. Sammensetningen 34:1 følger av eksakt masse. For å finne ut hvilke to fettsyrer det består av trengs MS/MS, og vi oppgir bare det nivået dataene støtter."}], "form": {"copied": "Adressen er kopiert.", "copyFail": "Kopieringen mislyktes. Adressen er info@spectraminds.io.", "fill": "Fyll inn navn, e-post og en melding først.", "opening": "Åpner e-postprogrammet ditt. Hvis ingenting åpnes, skriv til info@spectraminds.io.", "subject": "Prosjekthenvendelse fra {n}", "lName": "Navn", "lEmail": "E-post", "lOrg": "Organisasjon", "lStage": "Prosjektfase"}};</script>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>

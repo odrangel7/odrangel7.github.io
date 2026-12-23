@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpectraMinds | Análisis de datos de metabolómica y espectrometría de masas</title>
+<meta name="claude:search" content="Sitio web de SpectraMinds, una consultora de análisis de datos de metabolómica, lipidómica y proteómica, en español. Portada oscura con un espectro de masas interactivo, seguida de servicios, modalidades de trabajo, socios, quiénes somos, preguntas frecuentes y formulario de contacto. Verde azulado y azul sobre tinta oscura, una sola página.">
+<meta name="description" content="Análisis de datos de metabolómica, lipidómica y proteómica por LC-MS/MS: procesamiento, estadística, anotación de metabolitos y pipelines reproducibles en R, de los espectros crudos a la publicación. Primera consulta gratuita.">
+<link rel="canonical" href="https://spectraminds.io/es/">
+<link rel="alternate" hreflang="en" href="https://spectraminds.io/">
+<link rel="alternate" hreflang="es" href="https://spectraminds.io/es/">
+<link rel="alternate" hreflang="no" href="https://spectraminds.io/no/">
+<link rel="alternate" hreflang="x-default" href="https://spectraminds.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SpectraMinds">
+<meta property="og:locale" content="es_ES">
+<meta property="og:title" content="SpectraMinds: de los espectros de masas a las soluciones">
+<meta property="og:description" content="Análisis de datos de metabolómica, lipidómica y proteómica que convierte espectros complejos en conclusiones biológicas claras, para investigación que se publica.">
+<meta property="og:url" content="https://spectraminds.io/es/">
+<meta name="theme-color" content="#0b2f3a">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "SpectraMinds", "url": "https://spectraminds.io/es/", "email": "info@spectraminds.io", "inLanguage": "es", "description": "Análisis de datos de metabolómica, lipidómica y proteómica que convierte espectros complejos en conclusiones biológicas claras, para investigación que se publica.", "founder": {"@type": "Person", "name": "Oscar Daniel Rangel-Huerta"}, "sameAs": ["https://www.linkedin.com/company/spectraminds", "https://github.com/odrangel7", "https://orcid.org/0000-0001-8585-0108"]}</script>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="SpectraMinds, volver arriba"><img src="/assets/logo-horizontal-dark.png" alt="SpectraMinds" width="140" height="42"></a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#services">Servicios</a>
+      <a href="#partners">Con quién trabajamos</a>
+      <a href="#about">Quiénes somos</a>
+      <a href="#faq">Preguntas</a>
+      <a class="btn btn-solid" href="#contact">Reserva una consulta gratuita</a>
+      <div class="langs" role="group" aria-label="Idioma"><a href="/" lang="en" hreflang="en">EN</a><a href="/es/" lang="es" hreflang="es" aria-current="true">ES</a><a href="/no/" lang="nb" hreflang="no">NO</a></div>
+    </nav>
+  </div>
+</header>
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <h1>De los espectros de masas a las soluciones</h1>
+    <p class="sub">Análisis de datos de metabolómica, lipidómica, proteómica y espectrometría de masas que convierte espectros complejos en conclusiones biológicas claras y útiles, para investigación que se publica.</p>
+    <div class="actions">
+      <a class="btn btn-solid" href="#contact">Reserva una consulta gratuita</a>
+      <a class="btn btn-line" href="#services">Ver servicios</a>
+    </div>
+    <div class="scope">
+      <div class="scope-head"><span>Elige un pico para ver cómo lo interpretamos</span><span>Espectro LC-MS ilustrativo, modo positivo</span></div>
+      <svg id="spectrum" viewBox="0 0 1000 300" role="img" aria-label="Espectro de masas con seis picos anotados. Usa los botones de abajo para elegir uno."></svg>
+      <ul class="chips" id="chips" aria-label="Picos anotados"></ul>
+      <div class="read" aria-live="polite">
+        <div><h2 id="r-name"></h2><p class="meta" id="r-meta"></p></div>
+        <div><p id="r-text"></p><p class="fine">Las masas son valores exactos teóricos. Los picos del fondo son simulados.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap svc">
+    <div class="intro">
+      <h2>De los espectros crudos a resultados defendibles</h2>
+      <p class="lead">Análisis integral de metabolómica, lipidómica y proteómica por LC-MS/MS, desde los datos del instrumento hasta figuras listas para publicar. Cada proyecto se entrega con código reproducible y documentación clara.</p>
+      <a class="btn btn-dark" href="#contact">¿No sabes por dónde empezar? Escríbenos</a>
+    </div>
+    <ul class="svc-list">
+<li><h3>Procesamiento de datos de metabolómica</h3><p>Tus archivos crudos, procesados y con control de calidad con las herramientas que tu plataforma espera: detección de características, alineamiento, relleno de huecos y control de calidad.</p><details><summary>Qué incluye</summary><ul><li>Procesamiento LC-MS/MS con mzMine, Compound Discoverer, MS-DIAL y Skyline</li><li>Datos de Orbitrap, Q-TOF y triple cuadrupolo</li><li>Corrección de lotes, normalización y filtrado basado en QC</li><li>Formatos crudos y de fabricante: .raw (Thermo), .d (Agilent), .wiff (Sciex), mzML, mzXML, CDF</li></ul></details></li>
+<li><h3>Análisis estadístico y quimiometría</h3><p>Estadística que responde a tu pregunta biológica, no solo un gráfico de PCA. Métodos clásicos y multivariantes con validación rigurosa, para que las conclusiones resistan la revisión por pares.</p><details><summary>Qué incluye</summary><ul><li>Análisis multivariante: PCA, PLS-DA, OPLS-DA</li><li>Pruebas univariantes: t de Student, ANOVA, Kruskal-Wallis</li><li>Enriquecimiento de rutas con KEGG, Reactome y MetaboAnalyst</li><li>Análisis de metabolitos diferenciales, descubrimiento y validación de biomarcadores</li><li>Modelado multivariante en R: mixOmics (DIABLO), notame, MetaboAnalystR</li></ul></details></li>
+<li><h3>Anotación e identificación de metabolitos</h3><p>De características desconocidas a identificaciones fiables. Interpretación espectral, herramientas in silico y búsquedas en bases de datos, siempre con curación manual, porque una coincidencia automática no es una identificación.</p><details><summary>Qué incluye</summary><ul><li>Interpretación de espectros MS/MS</li><li>Fragmentación in silico con CFM-ID y MetFrag</li><li>Búsquedas en HMDB, LIPID MAPS, MoNA y GNPS</li><li>Flujos de anotación de Compound Discoverer</li><li>Verificación manual de cada compuesto informado</li></ul></details></li>
+<li><h3>Consultoría de diseño experimental</h3><p>El problema más barato de arreglar es el que nunca ocurre. Cuenta con nosotros antes de adquirir los datos y te ayudamos a diseñar un estudio que tus datos puedan sostener.</p><details><summary>Qué incluye</summary><ul><li>Cálculo del tamaño de muestra</li><li>Estrategia de QC: QC agrupado, blancos, orden de inyección</li><li>Mitigación de efectos de lote</li><li>Optimización del diseño experimental</li><li>Apoyo al desarrollo de métodos y planificación previa a la adquisición</li></ul></details></li>
+<li><h3>Pipelines de análisis reproducibles</h3><p>Cada análisis es un pipeline, no un script suelto: con control de versiones, documentado y reejecutable, para que los resultados se puedan reproducir, ampliar o auditar meses después.</p><details><summary>Qué incluye</summary><ul><li>Scripts y flujos de trabajo a medida en R (xcms, notame, mixOmics, MetaboAnalystR)</li><li>Código con control de versiones en GitHub</li><li>Principios FAIR de gestión de datos</li><li>Informes reproducibles con documentación completa</li><li>Procedimientos normalizados de trabajo para tu equipo</li></ul></details></li>
+<li><h3>Apoyo a la publicación</h3><p>Ayudamos a que el análisis supere la revisión: figuras, sección de métodos, reporte estadístico y respuestas a revisores, de forma precisa, completa y defendible.</p><details><summary>Qué incluye</summary><ul><li>Figuras con calidad de publicación</li><li>Secciones de métodos para manuscritos</li><li>Tablas y datos suplementarios</li><li>Reporte estadístico que cumple los estándares de las revistas</li><li>Apoyo en las respuestas a revisores</li></ul></details></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sec alt" id="how">
+  <div class="wrap">
+    <h2>Elige cómo trabajamos juntos</h2>
+    <p class="lead" style="margin-top:1rem">Cada colaboración tiene un alcance y unos entregables definidos, acordados antes de empezar. El precio depende del tamaño del proyecto: tras una consulta gratuita recibes un presupuesto cerrado.</p>
+    <div class="eng">
+<article><h3>Paquete de análisis estándar</h3><p class="for">Un conjunto de datos analizado por completo, de los archivos crudos a resultados que puedes defender.</p><ul><li>Control de calidad y procesamiento de un conjunto de datos LC-MS/MS</li><li>Estadística univariante y multivariante</li><li>Enriquecimiento de rutas</li><li>Informe con interpretación y figuras con calidad de publicación</li><li>Código R documentado y 30 días de soporte</li></ul><p class="when">Plazo habitual: de 3 a 4 semanas</p></article>
+<article><h3>Apoyo integral al estudio</h3><p class="for">Un socio de análisis para todo el proyecto, del diseño del estudio a la publicación.</p><ul><li>Todo lo del paquete estándar</li><li>Diseño del estudio y estrategia de QC antes de la adquisición</li><li>Seguimiento en los hitos acordados</li><li>Anotación con curación manual</li><li>Secciones de métodos, material suplementario y respuestas a revisores</li><li>Coautoría cuando la contribución lo justifique (ICMJE)</li></ul><p class="when">Plazo habitual: de 4 a 8 semanas de análisis más soporte continuo</p></article>
+<article><h3>Asesoría continua</h3><p class="for">Un socio de análisis disponible para equipos sin estadístico propio.</p><ul><li>Bolsa mensual de horas de consultoría</li><li>Revisión de protocolos, resultados y figuras a medida que avanza el trabajo</li><li>Prioridad en la agenda</li><li>Flexible: se pausa cuando el trabajo de laboratorio lo exige</li></ul><p class="when">Acuerdo mensual renovable</p></article>
+    </div>
+    <p class="extras">También disponible, y combinable con cualquier paquete: auditorías de QC y reanálisis de conjuntos de datos existentes, gestión de datos FAIR y depósito en repositorios, y talleres de formación para grupos de investigación.</p>
+    <h2 style="margin-top:4.5rem;font-size:clamp(1.6rem,2.8vw,2.1rem)">Del primer mensaje al informe final</h2>
+    <ol class="flow">
+<li><h3>Consulta gratuita</h3><p>Revisamos tus preguntas de investigación y tus datos, y recomendamos una estrategia de análisis.</p></li>
+<li><h3>Propuesta y presupuesto</h3><p>Alcance, plazo y precio cerrados antes de empezar a trabajar.</p></li>
+<li><h3>Análisis</h3><p>Pipelines reproducibles, con seguimiento en los hitos acordados.</p></li>
+<li><h3>Entrega y soporte</h3><p>Informe, figuras, tablas anotadas y código documentado, más 30 días de soporte.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="partners">
+  <div class="wrap">
+    <h2>Socios en proyectos de investigación reales</h2>
+    <p class="lead" style="margin-top:1rem">SpectraMinds aporta análisis de datos de metabolómica y espectrometría de masas a proyectos de salud humana, agricultura y seguridad de materiales, junto a universidades, institutos públicos de investigación y organizaciones de investigación aplicada en toda Europa.</p>
+    <div style="margin-top:2.4rem">
+<div class="part"><div class="sector">Salud humana, biomarcadores clínicos</div><div><h3>Universidad de Granada: DIVERSE</h3><p>Análisis de metabolómica para DIVERSE («Disentangling the Interplay Between Behaviors and Biomarkers Across the Lifespan»), un estudio sobre cómo se relacionan entre sí los biomarcadores de dieta, actividad física, sedentarismo y sueño a lo largo de las etapas de la vida.</p></div></div>
+<div class="part"><div class="sector">Agricultura, sanidad animal y vegetal</div><div><h3>Instituto Veterinario Noruego: Cropdrive</h3><p>Apoyo de metabolómica en Cropdrive, un proyecto del Consejo de Investigación de Noruega sobre cómo los cultivos de cobertura afectan a la salud del suelo, a los patógenos del suelo y al rendimiento en patata y hortalizas de raíz.</p></div></div>
+<div class="part"><div class="sector">Investigación aplicada, seguridad de materiales</div><div><h3>NIOM</h3><p>Colaboración en curso con NIOM, el Instituto Nórdico de Materiales Dentales, en Oslo.</p></div></div>
+    </div>
+    <h2 style="margin-top:4.5rem;font-size:clamp(1.6rem,2.8vw,2.1rem)">A quién ayudamos</h2>
+    <div class="who">
+<div><h3>Investigadores académicos y clínicos</h3><p>Tienes muestras, un instrumento LC-MS o una plataforma central, y una fecha límite de publicación. Llevamos tus datos de los archivos crudos a estadística validada, figuras y una sección de métodos que puedes defender en la revisión.</p><span class="need">Procesamiento, estadística, anotación, apoyo a la publicación</span></div>
+<div><h3>Institutos de investigación públicos e independientes</h3><p>Tus proyectos duran años, abarcan varios paquetes de trabajo y tienen obligaciones de reporte. Nos incorporamos como socio de análisis a largo plazo, con pipelines reproducibles y documentación.</p><span class="need">Pipelines, diseño de estudios, cooperación en investigación</span></div>
+<div><h3>Proyectos agroalimentarios y ambientales</h3><p>Metabolómica de suelo, plantas y alimentos con consecuencias prácticas: salud de los cultivos, calidad alimentaria, impacto ambiental. Extraemos señal biológica de diseños complejos de ensayos de campo.</p><span class="need">Diseño de estudios, procesamiento, quimiometría</span></div>
+<div><h3>Equipos que empiezan en metabolómica</h3><p>Si aún no sabes qué análisis necesitas, empieza con una consulta gratuita. Revisamos juntos tus preguntas de investigación y tus datos.</p><span class="need">Consultoría, formación</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="about">
+  <div class="wrap">
+    <h2>Análisis riguroso, respuestas claras</h2>
+    <div class="about" style="margin-top:2.2rem">
+      <div>
+        <p class="lead" style="margin-top:0">SpectraMinds existe para convertir datos complejos de metabolómica, lipidómica, proteómica y espectrometría de masas en conclusiones biológicas claras y útiles que aceleren el descubrimiento y la toma de decisiones.</p>
+        <p>Un buen análisis se apoya en un diseño de estudio riguroso, flujos de bioinformática transparentes y una colaboración cercana con los clientes. Nuestro objetivo es que el análisis de datos sea accesible, reproducible y parte de cada etapa de tu proyecto, de la planificación a la publicación.</p>
+        <h3>Dr. Oscar Daniel Rangel-Huerta, fundador</h3>
+        <p>Soy bioquímico y me especializo en el análisis de datos de metabolómica y espectrometría de masas, con más de diez años de experiencia en metabolómica nutricional, biomarcadores de enfermedad, toxinología e investigación ambiental.</p>
+        <p>Me doctoré en Bioquímica y Biología Molecular en la Universidad de Granada y después fui investigador posdoctoral en la Universidad de Oslo y en el Instituto Veterinario Noruego. Mi trabajo está donde la química se encuentra con la ciencia de datos: procesamiento LC-MS/MS, estadística multivariante y pipelines de análisis reproducibles en R. Trabajo como consultor, como colaborador y como coautor cuando la contribución lo justifica.</p>
+        <ul class="links">
+          <li><a href="https://orcid.org/0000-0001-8585-0108">ORCID</a></li>
+          <li><a href="https://www.linkedin.com/company/spectraminds">LinkedIn</a></li>
+          <li><a href="https://github.com/odrangel7">GitHub</a></li>
+        </ul>
+      </div>
+      <ul class="facts">
+<li><b>Más de 10 años</b>en metabolómica y análisis de datos de EM</li>
+<li><b>Más de 40 publicaciones</b>citadas más de 1.600 veces</li>
+<li><b>España, Noruega y más allá</b>colaboraciones en toda Europa</li>
+<li><b>Totalmente remoto</b>trabajando con equipos de todo el mundo</li>
+      </ul>
+    </div>
+    <div class="why">
+<div><h3>Reproducibilidad por defecto</h3><p>Cada entrega incluye código R documentado y con control de versiones, no solo un informe.</p></div>
+<div><h3>Visión de todo el proyecto</h3><p>La estrategia de QC, los efectos de lote y la potencia estadística se consideran antes de adquirir la primera muestra.</p></div>
+<div><h3>Pensado para la revisión por pares</h3><p>Estadística validada, figuras al nivel de las revistas y secciones de métodos defendibles.</p></div>
+<div><h3>Confidencial por defecto</h3><p>Los acuerdos de confidencialidad y los acuerdos conformes con el RGPD son práctica habitual.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap faq">
+    <div>
+      <h2>Preguntas frecuentes</h2>
+      <p class="lead" style="margin-top:1rem">Cómo es trabajar con SpectraMinds, del primer mensaje al informe final. ¿Algo más? <a href="#contact">Pregúntanos directamente</a>.</p>
+    </div>
+    <div class="faq-list">
+<details><summary>¿Con qué tipo de datos trabajáis?</summary><p>Datos de metabolómica, lipidómica y proteómica por LC-MS/MS de todos los instrumentos principales (Orbitrap, Q-TOF, triple cuadrupolo), en formatos crudos y de fabricante (.raw, .d, .wiff) y en formatos abiertos como mzML. Si no estás seguro de que tu conjunto de datos encaje, descríbelo en la consulta gratuita y te lo diremos.</p></details>
+<details><summary>¿Cuánto cuesta un análisis?</summary><p>El precio depende del tamaño y el alcance del proyecto, por eso no publicamos una tarifa fija. Tras una consulta gratuita recibes un presupuesto cerrado con alcance, entregables y plazo definidos antes de empezar.</p></details>
+<details><summary>¿Cuánto dura un proyecto?</summary><p>Un análisis estándar de un solo conjunto de datos suele tardar de 3 a 4 semanas. El apoyo integral al estudio son de 4 a 8 semanas de análisis más soporte continuo. Tu propuesta incluye un calendario concreto con seguimiento en los hitos acordados.</p></details>
+<details><summary>¿Podéis ayudar antes de adquirir los datos?</summary><p>Sí, y suele ser donde más valor aportamos. La consultoría de diseño cubre el tamaño de muestra, la estrategia de QC (QC agrupado, blancos, orden de inyección) y la mitigación de efectos de lote, para que los datos que adquieras sostengan las conclusiones que quieres sacar.</p></details>
+<details><summary>¿Qué recibo al final?</summary><p>Un informe de análisis con interpretación, figuras con calidad de publicación, tablas anotadas y código R documentado y con control de versiones. Los paquetes estándar incluyen 30 días de soporte tras la entrega.</p></details>
+<details><summary>¿Mis datos son confidenciales?</summary><p>Sí. Tus datos se tratan como confidenciales por defecto, y los acuerdos de confidencialidad y los acuerdos conformes con el RGPD son práctica habitual. Todas las consultas reciben el mismo trato, siga adelante o no el proyecto.</p></details>
+<details><summary>¿Participáis como coautores?</summary><p>Cuando la contribución lo justifica, siguiendo los criterios del ICMJE. En cualquier caso, también apoyamos el proceso de publicación: secciones de métodos, material suplementario, reporte estadístico y respuestas a revisores.</p></details>
+<details><summary>¿Cómo empezamos?</summary><p>Con una consulta gratuita. Cuéntanos tu proyecto con el formulario de abajo o en info@spectraminds.io. Revisamos tus preguntas de investigación y tus datos y recomendamos una estrategia de análisis, sin compromiso.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="wrap cwrap">
+    <div>
+      <h2>¿Tienes datos que necesitan respuestas?</h2>
+      <p class="lead" style="margin-top:1rem">Cuéntanos tu proyecto. Revisamos tus preguntas de investigación y recomendamos una estrategia de análisis, sin coste. Todas las consultas son confidenciales y los acuerdos de confidencialidad son bienvenidos.</p>
+      <div class="direct">
+        <p>¿Prefieres el correo?</p>
+        <p class="mail"><a href="mailto:info@spectraminds.io">info@spectraminds.io</a><button class="copy" type="button" id="copy">Copiar dirección</button></p>
+        <p style="margin-top:1.2rem"><a href="https://www.linkedin.com/company/spectraminds">LinkedIn</a> · <a href="https://github.com/odrangel7">GitHub</a> · <a href="https://orcid.org/0000-0001-8585-0108">ORCID</a></p>
+      </div>
+    </div>
+    <form id="cform" novalidate>
+      <div class="row2">
+        <div><label for="f-name">Nombre</label><input id="f-name" name="name" autocomplete="name" required></div>
+        <div><label for="f-email">Correo electrónico</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      <div class="row2">
+        <div><label for="f-org">Organización <span class="opt">(opcional)</span></label><input id="f-org" name="org" autocomplete="organization"></div>
+        <div><label for="f-stage">Etapa del proyecto <span class="opt">(opcional)</span></label>
+          <select id="f-stage" name="stage"><option value="">Elige una</option><option>Datos ya adquiridos</option><option>Estudio en diseño</option><option>Solo explorando</option></select></div>
+      </div>
+      <div><label for="f-msg">Mensaje</label><textarea id="f-msg" name="msg" required></textarea></div>
+      <div><button class="btn btn-solid" type="submit">Enviar mensaje</button></div>
+      <p id="status" role="status"></p>
+      <p class="formnote">Al enviar se abre tu aplicación de correo con el mensaje ya escrito. Para compartir archivos, responde al correo con los adjuntos.</p>
+    </form>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <span>© 2026 SpectraMinds</span>
+    <span><a href="mailto:info@spectraminds.io">info@spectraminds.io</a> · <a href="#services">Servicios</a> · <a href="#partners">Con quién trabajamos</a> · <a href="#about">Quiénes somos</a> · <a href="#faq">Preguntas</a></span>
+  </div>
+</footer>
+<script>window.SM_I18N={"spectrum": [{"short": "Colina", "name": "Colina", "meta": "C5H14NO+ · m/z 104.1070 · [M]+", "text": "Una amina cuaternaria pequeña que aparece al inicio del espectro. Su masa exacta y su tiempo de retención frente a un estándar auténtico permiten una identificación fiable, y sirve de ancla para las clases de lípidos con colina que aparecen más adelante."}, {"short": "Leucina / isoleucina", "name": "Leucina o isoleucina", "meta": "C6H14NO2+ · m/z 132.1019 · [M+H]+", "text": "Misma fórmula, misma masa, dos moléculas distintas. La masa sola no las separa, así que usamos el tiempo de retención y estándares antes de informar de una u otra."}, {"short": "Fragmento de fosfocolina", "name": "Fragmento de fosfocolina", "meta": "C5H15NO4P+ · m/z 184.0733 · ion producto MS/MS", "text": "No es un compuesto de la muestra sino una huella: este fragmento aparece en el MS/MS de fosfatidilcolinas y lisofosfatidilcolinas, y nos dice a qué clase de lípido pertenecen los iones más grandes."}, {"short": "Triptófano", "name": "Triptófano", "meta": "C11H13N2O2+ · m/z 205.0972 · [M+H]+", "text": "Un pico de aminoácido limpio y abundante. Lo confirmamos comparando el espectro MS/MS con una biblioteca y revisando el patrón isotópico, y después lo llevamos a la estadística."}, {"short": "LPC 16:0", "name": "Lisofosfatidilcolina 16:0", "meta": "C24H51NO7P+ · m/z 496.3398 · [M+H]+", "text": "El ion producto de m/z 184.0733 la sitúa en la clase de las lisofosfatidilcolinas. La masa del precursor y la coincidencia con la biblioteca indican después la cadena acilo. Es el paso en el que las coincidencias automáticas pasan una revisión manual."}, {"short": "PC 34:1", "name": "Fosfatidilcolina 34:1", "meta": "C42H83NO8P+ · m/z 760.5851 · [M+H]+", "text": "Un lípido de membrana mayoritario. La composición total 34:1 sale de la masa exacta. Saber qué dos ácidos grasos la forman requiere MS/MS, y solo informamos del nivel que la evidencia respalda."}], "form": {"copied": "Dirección copiada.", "copyFail": "No se pudo copiar. La dirección es info@spectraminds.io.", "fill": "Primero escribe tu nombre, tu correo y un mensaje.", "opening": "Abriendo tu aplicación de correo. Si no se abre, escribe a info@spectraminds.io.", "subject": "Consulta de proyecto de {n}", "lName": "Nombre", "lEmail": "Correo", "lOrg": "Organización", "lStage": "Etapa del proyecto"}};</script>
+<script src="/assets/main.js" defer></script>
+</body>
+</html>
